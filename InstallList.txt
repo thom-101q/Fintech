@@ -1,0 +1,7 @@
+Live Stock Data
+
+yfinance>=0.1.43 (Free US and UK)
+alpaca-py (Free Tier and API Key US Only)
+twelvedata (Free Tier Global and LSE 800 calls)
+eodhd (Free tier 20 calls per day EOD fundamentals)
+finnhub-python (60 calls per min US, UK, Int Paid)
