@@ -21,6 +21,22 @@ def PV(Rate, Time, FutureCash):
     
     return (FutureCash / ((1 + Rate)**Time))
 
+# I wanna think about these possibilities,
+# Fixed Cost, x Years, Exponential
+def Definer(Type):
+    # empty = np.zeros(AllTime - CostTime)
+    # ArrCost = FixCost * np.linspace(1, 1, CostTiSme)
+    # ArrCost = np.append(ArrCost, empty)
+    # print(ArrCost)
+    if Type == 1:
+        print("Fix Function Chosen")
+        def Costs(FixCost, CostTime, AllTime):
+            empty = np.zeros(AllTime - CostTime)
+            ArrCost = FixCost * np.linspace(1, 1, CostTime)
+            #Figure Out how to store costs function after ending internal loop
+            ArrCost = np.append(ArrCost, empty)
+            print(ArrCost)
+        return Costs()
 
 def NPV(Rate, B_Cashflow, B_Rate, Cost, CostTime, Years):
 
